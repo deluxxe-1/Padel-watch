@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Padel Watch</string>
+    <string name="team_1_default">Equipo 1</string>
+    <string name="team_2_default">Equipo 2</string>
+    <style name="Theme.PadelWatch" parent="@android:style/Theme.DeviceDefault"/>
+</resources>
